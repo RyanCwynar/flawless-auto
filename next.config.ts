@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  basePath: "/flawless-auto",
+  assetPrefix: "/flawless-auto/",
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
